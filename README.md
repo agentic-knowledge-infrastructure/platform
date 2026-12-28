@@ -67,12 +67,12 @@ points are published work that the sub-project can build on.
 
 | | Sub-project | Question | Starting points |
 |---|---|---|---|
-| C1 | Automated validation | Which check is enough for each commit? | [SALUS](https://doi.org/10.1145/3856369), [GenDB-V](https://arxiv.org/abs/2611.02779) |
-| C2 | Context assembly | What is the smallest context that is enough for the next action? | [Farsight](https://arxiv.org/abs/2612.38503), [OCTOPUS](https://arxiv.org/abs/2610.32586), [SemBench](https://doi.org/10.14778/3811243.3811249) |
+| C1 | Integration and distillation | How do traces of one team become insights for another? | [KGLiDS](https://doi.org/10.1109/ICDE60146.2024.00021), [DTGraph](https://doi.org/10.14778/3685800.3685851), [Clustering-based entity resolution](https://doi.org/10.1145/3749170) |
+| C2 | Adaptive materialization | What should be built before an agent asks for it? | [λ-Tune](https://doi.org/10.1145/3709652), [Enrichment](https://doi.org/10.1145/3552490.3552497) |
 | C3 | Agent coordination | Which running tasks serve the same need? | [MAFBench](https://doi.org/10.1145/3856318) |
 | C4 | Semantic transactions | How does the commit condition hold across millions of items and many stores? | [Optimistic control for agent writes](http://sites.computer.org/debull/A26mar/p40.pdf), [Property graph repairs](https://doi.org/10.14778/3797919.3797929), [Streaming connectivity](https://doi.org/10.14778/3675034.3675040), [Co-existing schema versions](https://doi.org/10.1145/3035918.3064046) |
-| C5 | Integration and distillation | How do traces of one team become insights for another? | [KGLiDS](https://doi.org/10.1109/ICDE60146.2024.00021), [DTGraph](https://doi.org/10.14778/3685800.3685851), [Clustering-based entity resolution](https://doi.org/10.1145/3749170) |
-| C6 | Adaptive materialization | What should be built before an agent asks for it? | [λ-Tune](https://doi.org/10.1145/3709652), [Enrichment](https://doi.org/10.1145/3552490.3552497) |
+| C5 | Automated validation | Which check is enough for each commit? | [SALUS](https://doi.org/10.1145/3856369), [GenDB-V](https://arxiv.org/abs/2611.02779) |
+| C6 | Context assembly | What is the smallest context that is enough for the next action? | [Farsight](https://arxiv.org/abs/2612.38503), [OCTOPUS](https://arxiv.org/abs/2610.32586), [SemBench](https://doi.org/10.14778/3811243.3811249) |
 
 ## First step
 
